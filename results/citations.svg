@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img">
+<title>Most frequently cited works within the position stand bibliography</title>
+<rect width="760" height="330" fill="#faf9f5"/>
+<g font-family="sans-serif" fill="#123836">
+<text x="20" y="33" font-size="21">Which sources recur across the bibliography?</text>
+<text x="20" y="58" font-size="13">Number of other listed works citing each source in Europe PMC</text>
+<text x="20" y="94" font-size="14">Group author (2009) · ref 11</text>
+<rect x="260" y="81" width="410.0" height="16" fill="#237b74"/>
+<text x="680.0" y="94" font-size="14">53</text>
+<text x="20" y="124" font-size="14">BJ Schoenfeld (2017) · ref 133</text>
+<rect x="260" y="111" width="208.9" height="16" fill="#237b74"/>
+<text x="478.9" y="124" font-size="14">27</text>
+<text x="20" y="154" font-size="14">BJ Schoenfeld (2017) · ref 83</text>
+<rect x="260" y="141" width="177.9" height="16" fill="#237b74"/>
+<text x="447.9" y="154" font-size="14">23</text>
+<text x="20" y="184" font-size="14">R Borde (2015) · ref 46</text>
+<rect x="260" y="171" width="131.5" height="16" fill="#237b74"/>
+<text x="401.5" y="184" font-size="14">17</text>
+<text x="20" y="214" font-size="14">J Grgic (2018) · ref 76</text>
+<rect x="260" y="201" width="131.5" height="16" fill="#237b74"/>
+<text x="401.5" y="214" font-size="14">17</text>
+<text x="20" y="244" font-size="14">CE Garber (2011) · ref 10</text>
+<rect x="260" y="231" width="123.8" height="16" fill="#237b74"/>
+<text x="393.8" y="244" font-size="14">16</text>
+<text x="20" y="274" font-size="14">S Steib (2010) · ref 82</text>
+<rect x="260" y="261" width="123.8" height="16" fill="#237b74"/>
+<text x="393.8" y="274" font-size="14">16</text>
+<text x="20" y="304" font-size="14">G Ralston (2017) · ref 89</text>
+<rect x="260" y="291" width="116.0" height="16" fill="#237b74"/>
+<text x="386.0" y="304" font-size="14">15</text>
+</g></svg>
